@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra</title>
+
+    <!--Tailwind CDN link-->
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+    <!--Icon Link-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<style>
+    html {
+        scroll-behavior: smooth;
+    }
+</style>
+
+<body>
+    <!-- Offer Section -->
+    <div class="flex items-center justify-around bg-black p-2" id="offer-section">
+        <p></p>
+        <h2 class="text-white">Sign Up and <strong>GET 20% OFF</strong> for your first order!</h2>
+        <i class="fa-solid fa-xmark text-white cursor-pointer" id="close-offer"></i>
+        <p></p>
+    </div>
+
+    <!-- Responsive NavBar -->
+    <div class="flex justify-between items-center p-4 sticky top-0 bg-white shadow-xl z-10">
+        <h1 class="text-3xl font-bold">Nostra</h1>
+        <img src="./image/menu.png" alt="" class="w-6 lg:hidden cursor-pointer" id="menu-icon">
+        <ul class="text-base gap-8  text-gray-600 hidden lg:flex">
+            <li class="hover:text-black hover:underline">
+                <a href="index.html">Home</a>
+            </li>
+            <li class="hover:text-black hover:underline">
+                <a href="#new arrivals">New Arrivals</a>
+            </li>
+            <li class="hover:text-black hover:underline">
+                <a href="#most wanted">Most Wanted</a>
+            </li>
+            <li class="hover:text-black hover:underline">
+                <a href="collection.html">Collections</a>
+            </li>
+            <li class="hover:text-black hover:underline">
+                <a href="contact.html">Contact Us</a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Side NavBar -->
+    <section class="bg-black fixed z-20 top-0 transition-all duration-1000"
+        style="width: 50%; height: 100vh; left: -50%;" id="side-nav">
+        <div class="flex justify-end p-3">
+            <i class="fa-solid fa-xmark text-white cursor-pointer" id="close-nav"></i>
+        </div>
+        <ul class="flex flex-col text-base gap-10  text-white items-center">
+            <li class="hover:text-white hover:underline">
+                <a href="#">Home</a>
+            </li>
+            <li class="hover:text-white hover:underline">
+                <a href="#new arrivals">New Arrivals</a>
+            </li>
+            <li class="hover:text-white hover:underline">
+                <a href="#most wanted">Most Wanted</a>
+            </li>
+            <li class="hover:text-white hover:underline">
+                <a href="collection.html">Collections</a>
+            </li>
+            <li class="hover:text-white hover:underline">
+                <a href="contact.html">Contact Us</a>
+            </li>
+        </ul>
+    </section>
+
+    <!-- Banner -->
+    <div class="relative mt-10 flex justify-center items-center">
+        <h1 class="absolute text-3xl md:text-5xl lg:text-7xl font-bold text-white mb-28">Level up your style with our</h1>
+        <p class="absolute text-sm md:text-lg lg:text-xl font-extrabold text-white mb-1">Summer Collections</p>
+        <img src="./image/banner.JPG" alt="Image" class="border rounded-xl w-fit mx-60">
+    </div>
+
+    <!-- Brand Section -->
+    <section class="mt-16 bg-white">
+        <h2 class="text-3xl font-bold ml-5">Brands</h2>
+        <!-- Brand Logos -->
+        <div class="mt-5 grid grid-cols-2 mx-7 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8">
+            <img src="./image/snitch logo.png" alt="" class="w-40 cursor-pointer">
+            <img src="./image/h&m logo.png" alt="" class="w-40 cursor-pointer">
+            <img src="./image/zara logo.png" alt="" class="w-40 cursor-pointer">
+            <img src="./image/peter england logo.png" alt="" class="w-40 cursor-pointer">
+            <img src="./image/allen solly logo.png" alt="" class="w-40 cursor-pointer">
+            <img src="./image/lee cooper logo.png" alt="" class="w-40 cursor-pointer">
+        </div>
+    </section>
+
+    <!-- Best Experience Section -->
+    <section class="mt-16">
+        <h2 class="text-3xl font-bold ml-5">We provide Best Customer Experiences</h2>
+        <div class="ml-5 grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
+            <!-- Original Products -->
+            <div class="bg-gray-200 rounded-2xl p-5 mt-5" style="width: 350px;">
+                <i class="fa-regular fa-circle-check fa-2xl" style="color: #000000;"></i>
+                <p class="mt-2"><strong>Original Products</strong></p>
+                <p>Discover authentic designs crafted with quality, style, and timeless fashion appeal always.</p>
+            </div>
+            <!-- Satisfaction -->
+            <div class="bg-gray-200 rounded-2xl p-5 mt-5" style="width: 350px;">
+                <i class="fa-solid fa-face-smile fa-2xl" style="color: #000000;"></i>
+                <p class="mt-2"><strong>Satisfaction Gurantee</strong></p>
+                <p>We ensure premium quality and comfort, giving you complete satisfaction every time.</p>
+            </div>
+            <!-- New Arrival -->
+            <div class="bg-gray-200 rounded-2xl p-5 mt-5" style="width: 350px;">
+                <i class="fa-solid fa-broom fa-2xl" style="color: #000000;"></i>
+                <p class="mt-2"><strong>New Arrival Everyday</strong></p>
+                <p>Discover fresh trends and exclusive designs crafted to redefine your style with modern elegance.</p>
+            </div>
+            <!-- Fast & Free Shipping -->
+            <div class="bg-gray-200 rounded-2xl p-5 mt-5" style="width: 350px;">
+                <i class="fa-solid fa-truck-fast fa-2xl" style="color: #000000;"></i>
+                <p class="mt-2"><strong>Fast & Free Shipping</strong></p>
+                <p>Enjoy quick, reliable delivery on every order — bringing your favorite styles straight to you.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrival Section -->
+    <section class="mt-12" id="new arrivals">
+        <h2 class="text-3xl font-bold ml-5">New Arrivals</h2>
+        <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-gray-100 rounded-xl shadow-md overflow-hidden mx-3">
+                <img src="./image/shirt.png" alt="" class="w-full h-60 object-cover">
+                <div class="flex justify-center py-4">
+                    <button class="bg-white px-4 py-2 rounded-full shadow hover:bg-gray-200">Shop Now →</button>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="bg-gray-100 rounded-xl shadow-md overflow-hidden mx-3">
+                <img src="./image/hooded shirt.png" alt="" class="w-full h-60 object-cover">
+                <div class="flex justify-center py-4">
+                    <button class="bg-white px-4 py-2 rounded-full shadow hover:bg-gray-200">Shop Now →</button>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="bg-gray-100 rounded-xl shadow-md overflow-hidden mx-3">
+                <img src="./image/jean.png" alt="" class="w-full h-60 object-cover">
+                <div class="flex justify-center py-4">
+                    <button class="bg-white px-4 py-2 rounded-full shadow hover:bg-gray-200">Shop Now →</button>
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="bg-gray-100 rounded-xl shadow-md overflow-hidden mx-3">
+                <img src="./image/tshirt.png" alt="" class="w-full h-60 object-cover">
+                <div class="flex justify-center py-4">
+                    <button class="bg-white px-4 py-2 rounded-full shadow hover:bg-gray-200">Shop Now →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Most wanted Section -->
+    <section class="mt-10" id="most wanted">
+        <h2 class="text-3xl font-bold ml-5">Most Wanted</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-5 mx-5 mt-5">
+            <!-- Most wanted Card 1 -->
+            <div class="relative overflow-hidden rounded-lg cursor-pointer hover:-translate-y-2 transform">
+                <p class="absolute px-3 py-1 text-2xl text-white mx-2 my-2 rounded-lg" style="background-color: red;">
+                    Sale</p>
+                <img src="./image/floral t-shirt.png" alt="" class="w-full h-60 object-cover">
+            </div>
+            <!-- Most wanted Card 2 -->
+            <div class="relative overflow-hidden rounded-lg cursor-pointer hover:-translate-y-2 transform">
+                <p class="absolute px-3 py-1 text-2xl text-white mx-2 my-2 rounded-lg" style="background-color: red;">
+                    Sale</p>
+                <img src="./image/jacket peter.png" alt="" class="w-full h-60 object-cover">
+            </div>
+            <!-- Most wanted Card 3 -->
+            <div class="relative overflow-hidden rounded-lg cursor-pointer hover:-translate-y-2 transform">
+                <p class="absolute px-3 py-1 text-2xl text-white mx-2 my-2 rounded-lg" style="background-color: red;">
+                    Sale</p>
+                <img src="./image/tshirt.png" alt="" class="w-full h-60 object-cover">
+            </div>
+            <!-- Most wanted Card 4 -->
+            <div class="relative overflow-hidden rounded-lg cursor-pointer hover:-translate-y-2 transform">
+                <p class="absolute px-3 py-1 text-2xl text-white mx-2 my-2 rounded-lg" style="background-color: red;">
+                    Sale</p>
+                <img src="./image/shirt be.png" alt="" class="w-full h-60 object-cover">
+            </div>
+            <!-- Most wanted Card 5 -->
+            <div class="relative overflow-hidden rounded-lg cursor-pointer hover:-translate-y-2 transform">
+                <p class="absolute px-3 py-1 text-2xl text-white mx-2 my-2 rounded-lg" style="background-color: red;">
+                    Sale</p>
+                <img src="./image/hooded shirt.png" alt="" class="w-full h-60 object-cover">
+            </div>
+            <!-- Most wanted Card 6 -->
+            <div class="relative overflow-hidden rounded-lg cursor-pointer hover:-translate-y-2 transform">
+                <p class="absolute px-3 py-1 text-2xl text-white mx-2 my-2 rounded-lg" style="background-color: red;">
+                    Sale</p>
+                <img src="./image/shirt snitch.png" alt="" class="w-full h-60 object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Limited Offer Section -->
+    <section class="mt-10 bg-black h-96 w-fit">
+        <div class="flex justify-center gap-12 mx-5">
+            <img src="./image/limited offer img.jpg" alt="image" class="hidden md:block w-72 h-64 mt-16">
+            <div class="text-white mt-32">
+                <h1 class="text-4xl font-extrabold">Limited Offer</h1>
+                <p class="text-3xl font-bold mt-3">35% OFF on this for the first 30 Customers</p>
+                <button class="bg-white text-black px-4 py-2 font-semibold rounded-lg mt-3">Shop Now →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- News letter Section -->
+    <section class="text-center mt-10">
+        <h1 class="text-3xl font-bold">Join our News Letter</h1>
+        <p class="text-gray-800">Sign Up for our email newspaper to get exclusive Discounts, Updates, and More..!</p>
+        <div class="flex flex-col items-center">
+            <input type="text" class="border-2 rounded-md border-black m-5 p-2" style="width: 80%;">
+            <button class="bg-black  border  border-black  text-white  p-2  rounded">Subscribe →</button>
+        </div>
+    </section>
+
+    <!--Footer Section-->
+    <section class="bg-black p-10 mt-10 text-white">
+        <h1 class="text-4xl tex font-bold">Nostra</h1>
+        <p class="mt-5">Nostra brings you timeless fashion with premium quality, modern designs, and unmatched style for
+            every occasion and personality.</p>
+        <div class="flex mt-5 gap-10 ">
+            <p><i class="fa-brands fa-instagram fa-xl" style="color: #ffffff;"></i></p>
+            <p><i class="fa-brands fa-x-twitter fa-xl" style="color: #ffffff;"></i></p>
+            <p><i class="fa-brands fa-facebook fa-xl" style="color: #ffffff;"></i></p>
+        </div>
+        <p class="mt-5">@ 2025 Nostra.com</p>
+    </section>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
